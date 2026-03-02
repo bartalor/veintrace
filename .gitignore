@@ -1,0 +1,8 @@
+veintrace
+
+# BPF build artifacts
+bpf/*.o
+bpf/vmlinux.h
+
+# Generated BPF object files (embedded in Go, not needed separately)
+internal/profiler/*.o
