@@ -1,4 +1,4 @@
-veintrace
+/veintrace
 
 # BPF build artifacts
 bpf/*.o
